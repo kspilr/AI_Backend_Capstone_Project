@@ -8,3 +8,5 @@ venv/
 *.egg-info/
 .vscode/
 .idea/
+screenshots/cropped/
+screenshots/data_uris.json
